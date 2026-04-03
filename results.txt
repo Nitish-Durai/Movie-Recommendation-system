@@ -1,0 +1,33 @@
+﻿Loading datasets...
+Credits Shape: (4803, 4)
+Movies Shape: (4803, 20)
+Cleaning data...
+Building TF-IDF matrix...
+TF-IDF Matrix Shape: (4803, 10417)
+Computing Sigmoid Kernel...
+
+Recommendations for 'Avatar':
+1341                Obitaemyy Ostrov
+634                       The Matrix
+3604                       Apollo 18
+2130                    The American
+775                        Supernova
+529                 Tears of the Sun
+151                          Beowulf
+311     The Adventures of Pluto Nash
+847                         Semi-Pro
+942                 The Book of Life
+Name: original_title, dtype: object
+
+Recommendations for 'Spy Kids':
+1302    Spy Kids 2: The Island of Lost Dreams
+1155                  Spy Kids 3-D: Game Over
+1769      Spy Kids: All the Time in the World
+4044                               Go for It!
+3359                              In Too Deep
+1631                                 Mr. 3000
+1825                Jimmy Neutron: Boy Genius
+339                           The Incredibles
+3793                     The Velocity of Gary
+1081                       Revolutionary Road
+Name: original_title, dtype: object
